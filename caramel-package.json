@@ -1,0 +1,11 @@
+{
+  "name": "caramel/jetstream",
+  "version": "0.1.0",
+  "description": "Full application starter kit — teams, API tokens, profile management, 2FA",
+  "require": {
+    "caramel/fortify": "*",
+    "caramel/sanctum": "*"
+  },
+  "providers": ["caramel::jetstream::JetstreamServiceProvider"],
+  "config": "include/caramel/jetstream/config.hpp"
+}
